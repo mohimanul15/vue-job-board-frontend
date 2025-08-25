@@ -27,3 +27,7 @@ npm run dev
 ```sh
 npm run build
 ```
+
+Project Link
+
+## [Open Live Link](https://vue-job-board.surge.sh/)
